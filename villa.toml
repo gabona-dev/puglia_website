@@ -1,0 +1,67 @@
+# ============================================================
+#  I DATI DELLA CASA. È l'unico file da compilare.
+#  Dopo ogni modifica:   python3 tools/build.py
+#  Quello che resta vuoto ("" oppure 0) NON compare sul sito:
+#  niente viene inventato. Il sito è pubblico: mai password qui.
+# ============================================================
+
+# Indirizzo definitivo del sito, con la barra finale.
+site_url = "https://villaaura.uk/"
+
+# Nome della casa. Vuoto = "Una Villa in Puglia", tradotto in ogni lingua.
+name = "Villa Aura"
+
+# true = esiste la pagina "in vendita" (non è linkata dalle pagine di affitto)
+sale_page = true
+
+# false = la pagina esiste per chi riceve il link, ma Google non la mostra
+sale_in_google = false
+
+[contact]
+# Basta UNO di questi tre perché il sito inizi a ricevere richieste.
+whatsapp = ""         # con prefisso, es. "+39 333 1234567"
+email = ""            # visibile a tutti
+form_endpoint = "https://formspree.io/f/mkjbkkob"    # es. "https://formspree.io/f/abcdwxyz"
+reply_hours = 0       # es. 24 -> "Rispondiamo entro 24 ore". Solo se è vero.
+
+[house]
+guests = 10           # massimo consentito
+bedrooms = 0
+beds = ""             # es. "4 + 2"
+bathrooms = 0
+size_m2 = 0
+pool = ""             # metri, es. "14 × 4"
+# Aggiungi solo ciò che c'è davvero. Voci disponibili:
+# "air_conditioning", "wifi", "heating", "dishwasher", "washing_machine", "bbq",
+# "parking", "linen", "pool_towels", "cot", "high_chair", "fenced_pool",
+# "heated_pool", "smart_tv", "outdoor_shower", "pets", "ev_charger", "cleaning"
+amenities = []
+
+[price]
+from_week = 0         # euro a settimana, es. 3500 -> "da 3.500 € a settimana"
+min_nights = 0        # es. 7
+# Servizi compresi nel prezzo: stesse voci di "amenities"
+included = []
+
+# Listino per periodo (facoltativo, consigliato). Togli i # e copia il blocco.
+# [[season]]
+# from = 2027-05-01
+# to = 2027-06-12
+# week = 3500
+# min_nights = 5
+
+# Recensioni vere, con il permesso dell'ospite. Togli i # e copia il blocco.
+# [[review]]
+# text = "..."
+# author = "Anna, Monaco di Baviera"
+# date = "luglio 2026"
+# lang = "it"         # lingua in cui è scritta la recensione
+
+[legal]
+cin = ""              # Codice Identificativo Nazionale
+owner = ""            # titolare del trattamento dei dati
+address = ""          # recapito postale (non quello della villa)
+privacy_email = ""
+form_provider = "Formspree, Inc. (USA)"    # es. "Formspree, Inc. (USA)"
+retention = ""        # es. "12"  (mesi)
+policy_date = ""      # es. "2027-01-10"
