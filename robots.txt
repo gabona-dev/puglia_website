@@ -1,4 +1,3 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://gabona-dev.github.io/website/sitemap.xml
+Sitemap: https://villaaura.uk/sitemap.xml
