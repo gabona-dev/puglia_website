@@ -1,8 +1,187 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://gabona-dev.github.io/website/</loc>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://gabona-dev.github.io/website/"/>
-    <xhtml:link rel="alternate" hreflang="it" href="https://gabona-dev.github.io/website/?lang=it"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gabona-dev.github.io/website/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gabona-dev.github.io/website/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gabona-dev.github.io/website/it/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gabona-dev.github.io/website/"/>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/piscina-notte.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/villa-ulivi-mare.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/villa-piscina.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/giardino-tramonto.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/viale-ulivi.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/villa-notte.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gabona-dev.github.io/website/fr/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gabona-dev.github.io/website/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gabona-dev.github.io/website/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gabona-dev.github.io/website/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gabona-dev.github.io/website/it/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gabona-dev.github.io/website/"/>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/piscina-notte.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/villa-ulivi-mare.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/villa-piscina.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/giardino-tramonto.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/viale-ulivi.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/villa-notte.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gabona-dev.github.io/website/de/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gabona-dev.github.io/website/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gabona-dev.github.io/website/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gabona-dev.github.io/website/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gabona-dev.github.io/website/it/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gabona-dev.github.io/website/"/>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/piscina-notte.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/villa-ulivi-mare.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/villa-piscina.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/giardino-tramonto.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/viale-ulivi.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/villa-notte.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gabona-dev.github.io/website/it/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gabona-dev.github.io/website/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gabona-dev.github.io/website/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gabona-dev.github.io/website/de/"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gabona-dev.github.io/website/it/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gabona-dev.github.io/website/"/>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/piscina-notte.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/villa-ulivi-mare.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/villa-piscina.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/giardino-tramonto.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/viale-ulivi.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/villa-notte.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gabona-dev.github.io/website/torre-guaceto.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gabona-dev.github.io/website/torre-guaceto.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gabona-dev.github.io/website/fr/torre-guaceto.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gabona-dev.github.io/website/de/torre-guaceto.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gabona-dev.github.io/website/it/torre-guaceto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gabona-dev.github.io/website/torre-guaceto.html"/>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/ulivi-adriatico.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gabona-dev.github.io/website/fr/torre-guaceto.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gabona-dev.github.io/website/torre-guaceto.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gabona-dev.github.io/website/fr/torre-guaceto.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gabona-dev.github.io/website/de/torre-guaceto.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gabona-dev.github.io/website/it/torre-guaceto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gabona-dev.github.io/website/torre-guaceto.html"/>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/ulivi-adriatico.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gabona-dev.github.io/website/de/torre-guaceto.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gabona-dev.github.io/website/torre-guaceto.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gabona-dev.github.io/website/fr/torre-guaceto.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gabona-dev.github.io/website/de/torre-guaceto.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gabona-dev.github.io/website/it/torre-guaceto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gabona-dev.github.io/website/torre-guaceto.html"/>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/ulivi-adriatico.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gabona-dev.github.io/website/it/torre-guaceto.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gabona-dev.github.io/website/torre-guaceto.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gabona-dev.github.io/website/fr/torre-guaceto.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gabona-dev.github.io/website/de/torre-guaceto.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gabona-dev.github.io/website/it/torre-guaceto.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gabona-dev.github.io/website/torre-guaceto.html"/>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/ulivi-adriatico.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gabona-dev.github.io/website/puglia-itinerary.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gabona-dev.github.io/website/puglia-itinerary.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gabona-dev.github.io/website/fr/itineraire-pouilles.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gabona-dev.github.io/website/de/apulien-reiseroute.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gabona-dev.github.io/website/it/itinerario-puglia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gabona-dev.github.io/website/puglia-itinerary.html"/>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/giardino-tramonto.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gabona-dev.github.io/website/fr/itineraire-pouilles.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gabona-dev.github.io/website/puglia-itinerary.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gabona-dev.github.io/website/fr/itineraire-pouilles.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gabona-dev.github.io/website/de/apulien-reiseroute.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gabona-dev.github.io/website/it/itinerario-puglia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gabona-dev.github.io/website/puglia-itinerary.html"/>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/giardino-tramonto.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gabona-dev.github.io/website/de/apulien-reiseroute.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gabona-dev.github.io/website/puglia-itinerary.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gabona-dev.github.io/website/fr/itineraire-pouilles.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gabona-dev.github.io/website/de/apulien-reiseroute.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gabona-dev.github.io/website/it/itinerario-puglia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gabona-dev.github.io/website/puglia-itinerary.html"/>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/giardino-tramonto.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gabona-dev.github.io/website/it/itinerario-puglia.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gabona-dev.github.io/website/puglia-itinerary.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gabona-dev.github.io/website/fr/itineraire-pouilles.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gabona-dev.github.io/website/de/apulien-reiseroute.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gabona-dev.github.io/website/it/itinerario-puglia.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gabona-dev.github.io/website/puglia-itinerary.html"/>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/giardino-tramonto.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gabona-dev.github.io/website/villa-for-sale.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gabona-dev.github.io/website/villa-for-sale.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gabona-dev.github.io/website/fr/villa-a-vendre.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gabona-dev.github.io/website/de/villa-kaufen.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gabona-dev.github.io/website/it/villa-in-vendita.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gabona-dev.github.io/website/villa-for-sale.html"/>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/villa-piscina.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/piscina-ghiaia.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gabona-dev.github.io/website/fr/villa-a-vendre.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gabona-dev.github.io/website/villa-for-sale.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gabona-dev.github.io/website/fr/villa-a-vendre.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gabona-dev.github.io/website/de/villa-kaufen.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gabona-dev.github.io/website/it/villa-in-vendita.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gabona-dev.github.io/website/villa-for-sale.html"/>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/villa-piscina.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/piscina-ghiaia.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gabona-dev.github.io/website/de/villa-kaufen.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gabona-dev.github.io/website/villa-for-sale.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gabona-dev.github.io/website/fr/villa-a-vendre.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gabona-dev.github.io/website/de/villa-kaufen.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gabona-dev.github.io/website/it/villa-in-vendita.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gabona-dev.github.io/website/villa-for-sale.html"/>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/villa-piscina.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/piscina-ghiaia.jpg</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://gabona-dev.github.io/website/it/villa-in-vendita.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://gabona-dev.github.io/website/villa-for-sale.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://gabona-dev.github.io/website/fr/villa-a-vendre.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://gabona-dev.github.io/website/de/villa-kaufen.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://gabona-dev.github.io/website/it/villa-in-vendita.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://gabona-dev.github.io/website/villa-for-sale.html"/>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/villa-piscina.jpg</image:loc></image:image>
+    <image:image><image:loc>https://gabona-dev.github.io/website/assets/images/piscina-ghiaia.jpg</image:loc></image:image>
   </url>
 </urlset>

@@ -6,7 +6,7 @@
   var image = document.createElement('img');
   viewer.prepend(image);
   var caption = viewer.querySelector('[data-viewer-caption]');
-  var photos = Array.prototype.slice.call(document.querySelectorAll('[data-plate] img'));
+  var photos = Array.prototype.slice.call(document.querySelectorAll('[data-photo] img'));
   var index = 0;
 
   var buttons = photos.map(function (photo, i) {
@@ -14,13 +14,11 @@
     button.type = 'button';
     button.className = 'plate__open';
     button.addEventListener('click', function () { show(i); viewer.showModal(); });
-    photo.closest('[data-plate]').appendChild(button);
+    photo.closest('[data-photo]').appendChild(button);
     return button;
   });
 
-  function label() {
-    buttons.forEach(function (b, i) { b.setAttribute('aria-label', window.t('viewer.open') + ': ' + photos[i].alt); });
-  }
+  buttons.forEach(function (b, i) { b.setAttribute('aria-label', window.t('viewer.open') + ': ' + photos[i].alt); });
 
   function show(i) {
     index = (i + photos.length) % photos.length;
@@ -46,7 +44,4 @@
     if (Math.abs(moved) > 50) show(index + (moved < 0 ? 1 : -1));
     startX = null;
   });
-
-  label();
-  document.addEventListener('languagechange', label);
 })();

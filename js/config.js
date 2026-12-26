@@ -8,7 +8,7 @@ window.SITE = {
   // Optional. If set, visitors are offered this address when sending fails.
   contactEmail: '',
 
-  // First language is the one written in the HTML. Each other language needs
-  // a file in js/i18n/ with the same code.
-  languages: ['en', 'it']
+  // Optional. International number, digits only, e.g. '393331234567'.
+  // If set, a WhatsApp link appears next to the send button.
+  whatsapp: ''
 };
